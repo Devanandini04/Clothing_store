@@ -70,3 +70,25 @@ def search_products(query):
 if __name__ == '__main__':
     # Server ko port 5001 par chalao
     app.run(debug=True, port=5001)
+    # --- VIRTUAL TRY-ON (VTO) ENDPOINT ---
+@app.route('/api/vto', methods=['POST'])
+def handle_vto():
+    """
+    Handles the image-to-image virtual try-on.
+    Receives a user image and a product image.
+    """
+    
+    # 1. TODO: Get images from the frontend (user_image, product_image)
+    
+    # 2. TODO: Pre-process the images
+    
+    # 3. TODO: Call the HR-VITON model script
+    # This is the "dummy" part for now
+    
+    # 4. TODO: Get the result image
+    
+    # 5. For now, just return a success message
+    print("VTO Endpoint was called successfully!")
+    
+    # We will eventually send back the final image file
+    return jsonify({"message": "VTO endpoint is working!"})
